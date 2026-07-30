@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Peta Indonesia",
-  description: "Homepage interaktif peta Indonesia dengan overlay awan",
+  title: "INMALUKU",
+  description: "Surga Indonesia Timur",
 };
 
 export default function RootLayout({

@@ -28,7 +28,64 @@ body {
 }
 
 img,
-canvas {
+canvas,
+video {
   user-select: none;
   -webkit-user-drag: none;
+}
+
+.seram-highlight {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.seram-highlight-visible {
+  animation: seram-highlight-blink 1.35s ease-in-out infinite;
+}
+
+@keyframes seram-highlight-blink {
+
+  0%,
+  100% {
+    opacity: 0.18;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.boat-scene {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.9);
+  transition:
+    opacity 2000ms ease,
+    transform 6000ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.boat-scene-visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.boat-scene-hidden {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.9);
+}
+
+.boat-wave-motion {
+  animation: boat-wave-motion 4.8s ease-in-out infinite;
+  transform-origin: 50% 72%;
+}
+
+@keyframes boat-wave-motion {
+
+  0%,
+  100% {
+    transform: translateX(-0.08cm) rotate(-1.2deg);
+  }
+
+  50% {
+    transform: translateX(0.08cm) rotate(1.2deg);
+  }
 }
